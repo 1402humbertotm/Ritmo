@@ -1,0 +1,23 @@
+RITMO - treino, dieta e rotina
+
+COMO ABRIR
+1. Extraia a pasta inteira do zip.
+2. Abra o arquivo index.html no Chrome ou no Edge.
+
+ARQUIVOS
+index.html          o site completo (telas, estilos e funções)
+armazenamento.js    onde os dados são salvos
+
+COMO ESTA VERSÃO FUNCIONA
+- Os dados ficam só neste navegador. Limpar os dados do navegador apaga as contas.
+- Todas as contas criadas neste navegador se enxergam. Dá para testar amigos,
+  desafios e compartilhamento criando duas contas, mas não entre aparelhos.
+- As contas da versão online não vêm junto: aqui você começa do zero.
+- A senha separa as contas, mas não protege os dados de quem usa este navegador.
+- A fonte Lexend vem da internet. Sem conexão, o site usa a fonte do sistema.
+
+PARA COLOCAR NO AR
+Envie os dois arquivos para qualquer hospedagem de site estático, com HTTPS.
+Cada visitante terá os dados só no próprio navegador. Para login de verdade e
+amigos em aparelhos diferentes, é preciso ligar o armazenamento.js a um banco
+de dados online, como o Supabase.
