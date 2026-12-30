@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/auth/:caminho*", "destination": "https://ep-aged-unit-b6ccbbsi.neonauth.c-2.sa-east-1.aws.neon.tech/neondb/auth/:caminho*" }
+  ]
+}
